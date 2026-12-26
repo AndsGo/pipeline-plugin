@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+## [0.16.3] — 2026-12-26（契约 0.12.0）
+
+正式收口 `0.16.3` 系列（合入 `rc.1` 跨 CLI 阶段技能、`rc.2` 业务摘要与产品需求提炼、`rc.3` 只读 Bug 调查与修复交接），与 `pipeline-orchestrator` `v0.8.0` ～ `v0.10.x` 主干正式对齐：
+
+- **只读 Bug 调查与修复交接**（`skills/pipeline-bug/SKILL.md`）：新增只读故障调查技能，提炼实际、预期、影响、复现步骤与分类建议输出结构化 `bug-card`，不擅自修改代码或自动定性确认。
+- **产品需求池提炼与简洁／专业双档摘要**（`skills/pipeline-intake/SKILL.md`、`skills/_shared/handoff-spec.md`、`skills/pipeline-compound/SKILL.md`）：新增结构化需求收集提炼 skill；统一简洁业务结论与完整工程交接边界，风险、限制与下一步行动绝不丢失。
+- **跨 Agent CLI 便携兼容**：各阶段技能统一优先读取 `AGENTS.md` 与 `docs/pipeline/PROJECT-KNOWLEDGE.md`，完整兼容 Claude Code、Codex CLI 与 OpenCode。
+
 ## [0.16.3-rc.2] — 2026-11-17（契约 0.12.0）
 
 - 新增需求收集产品提炼 skill，输出结构化需求卡片并按补充更新，保留事实、假设与待澄清事项。
